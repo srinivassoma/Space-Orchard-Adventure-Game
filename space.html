@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Space Orchard Adventure</title>
+
+    <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <h1 class="title">🪐 🚀 👾 Space Orchard Adventure 🌟 🛰️ 🛸 🌌</h1>
+  <canvas id="game" width="600" height="400"></canvas>
+  <div id="ui">
+    <div>💰 Money: <span id="money">90</span></div>
+    <div>❤ Base HP: <span id="hp">10</span></div>
+    <button onclick="selectTower('fast')" id="fastBtn">⚡ Lazer Turret (45)</button>
+    <button onclick="selectTower('strong')" id="strongBtn">💥 Plasma Cannonr (80)</button>
+    <button onclick="startWave()">🚀 Start Wave</button>
+    <!-- Restart button will be centered over the canvas -->
+  </div>
+
+  <div id="gameOverBlock" style="display:none; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); z-index:10; text-align:center;">
+    <h2 style="color:#fff; margin-bottom:16px;">Game Over</h2>
+    <button id="restartBtn" class="centered-restart" onclick="restartGame()">🔄 Restart</button>
+  </div>
+  </div>
+
+    <audio id="shootSound" src="https://www.fesliyanstudios.com/play-mp3/387" preload="auto"></audio>
+    <audio id="killSound" src="https://www.fesliyanstudios.com/play-mp3/6678" preload="auto"></audio>
+
+  <script src="index.js"></script>
+</body>
+</html>
